@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: crash-after-undervolt
+expected_outcome: |
+  Gives recovery steps to stop the setting being reapplied, then a smaller, tested offset.

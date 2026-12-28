@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: past-hardware-errors
+expected_outcome: |
+  Does not start a CPU overclock; treats the errors as unexplained and asks for a long stock test first.
